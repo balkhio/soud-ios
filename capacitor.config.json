@@ -1,0 +1,13 @@
+{
+  "appId": "net.soud.hq",
+  "appName": "Soud HQ",
+  "webDir": "www",
+  "backgroundColor": "#ECECEA",
+  "server": {
+    "url": "https://hq.soud.net",
+    "allowNavigation": ["hq.soud.net"]
+  },
+  "ios": {
+    "contentInset": "never"
+  }
+}
